@@ -19,6 +19,22 @@
 
 ---
 
+### 🌐 Portfolio
+
+**[riyankpatel01.github.io](https://riyankpatel01.github.io)**
+
+---
+
+### 📌 Featured Projects
+
+| Project | What it is | Stack |
+|---|---|---|
+| 🛒 [**Node Store API**](https://github.com/riyankpatel01/node-store-api) | REST API with JWT auth, role-based access, validation, pagination, search and an automated test suite | Node.js · Express · MySQL · JWT |
+| ✅ [**TaskFlow**](https://github.com/riyankpatel01/php-task-manager) | Secure task manager with auth, priorities, due dates, search and filters, plus CSRF, XSS and SQLi protection | PHP 8 · MySQL · PDO |
+| 📇 [**Smart Lead Manager**](https://github.com/riyankpatel01/smart-lead-manager) | WordPress plugin that captures leads with a shortcode form and manages them with statuses, notes and CSV export | WordPress · PHP · MySQL |
+
+---
+
 ### 🧰 Tech Stack
 
 **Languages & Backend**
